@@ -12,6 +12,7 @@ public class Exercise11 {
 		if (calification >= 10) {
 			message = "You passed";
 			System.out.println("Calification: " + calification + ", " + message);
+			
 		}
 	}
 }
