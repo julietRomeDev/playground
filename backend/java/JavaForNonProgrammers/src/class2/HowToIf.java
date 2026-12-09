@@ -24,7 +24,7 @@ public class HowToIf {
 		if (number < 15) {
 			number++;
 			
-		}else if(n > 15){
+		}else if(number > 15){
 			number--;
 		}else{
 			number = number + 5;
