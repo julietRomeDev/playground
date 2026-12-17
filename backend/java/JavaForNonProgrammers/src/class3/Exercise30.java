@@ -8,7 +8,7 @@ public class Exercise30 {
  * 
  *  - Addition
  *  - Substraction
- *  - Multiplcation
+ *  - Multiplication
  *  - Division
  *  
  *  Add a menu that allow to exit by pressing 0
